@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaíBio - Sobre Nós</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body onload="protegerPagina()">
+
+<!-- Firebase -->
+<script type="module">
+import { protegerPagina, sair } from "./script.js";
+window.protegerPagina = protegerPagina;
+window.sair = sair;
+</script>
+
+<!-- NAVBAR FIXA -->
+<nav class="navbar-fixed">
+    <div class="navbar-container">
+        <div class="navbar-brand">
+            <a href="home.html" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-arrow-left"></i> AçaíBio
+            </a>
+        </div>
+        <div class="navbar-menu">
+            <a href="home.html" class="nav-link">Início</a>
+            <a href="config.html" class="nav-link">Configurações</a>
+            <a href="#" onclick="sair()" class="nav-link logout">Sair</a>
+        </div>
+    </div>
+</nav>
+
+<!-- LAYOUT PRINCIPAL -->
+<div class="layout">
+
+    <!-- COLUNA DA ESQUERDA - SIDEBAR -->
+    <div class="leftSide">
+        <header class="sidebar-header">
+            <div class="header-icon">ℹ️</div>
+            <h2>Sobre Nós</h2>
+            <p class="header-subtitle">Nossa História</p>
+        </header>
+
+        <nav class="sidebar-nav">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+            </a>
+            <a href="sobre.html" class="nav-item active">
+                <i class="fas fa-info-circle"></i>
+                <span>Sobre</span>
+            </a>
+            <a href="curiosidades.html" class="nav-item">
+                <i class="fas fa-lightbulb"></i>
+                <span>Curiosidades</span>
+            </a>
+            <a href="config.html" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+            <a href="#" onclick="sair()" class="nav-item logout-item">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-stats">
+            <div class="stat-box">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-info">
+                    <p class="stat-label">Missão</p>
+                    <p class="stat-value">Qualidade</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <p class="stat-label">Comunidade</p>
+                    <p class="stat-value">Global</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">💚</div>
+                <div class="stat-info">
+                    <p class="stat-label">Paixão</p>
+                    <p class="stat-value">Açaí</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="content">
+
+        <!-- HEADER SOBRE -->
+        <div class="card card-about-header">
+            <h2 class="about-title">Sobre a AçaíBio</h2>
+            <p class="about-subtitle">Descubra nossa missão, visão e valores</p>
+        </div>
+
+        <!-- MISSÃO -->
+        <div class="card about-card">
+            <div class="about-header">
+                <div class="about-icon">🎯</div>
+                <h3>Qual é o Nosso Objetivo?</h3>
+            </div>
+
+            <div class="about-content">
+                <p>O objetivo é ajudar os usuários que querem conhecer mais sobre o Açaí. Fizemos o app com intuito dele ser informativo e simples. Tondo tudo em vista, o objetivo é ideal para aqueles que amam açaí e querem conhecer as características gerais do fruto. Aqui faremos a pedido de você um histórico, o app apresenta reportagens e comédias exclusivos sobre os benefícios nutricionais da fruta. Encaixamos personalizada sua ligela ou smoothie. O app também oferece artigos, curiosidades e dicas de consumo para aproveitar ao máximo o poder do açaí.</p>
+
+                <div class="mission-gallery">
+                    <img src="assets/111aça.jpeg" alt="Açaí natural">
+                </div>
+            </div>
+        </div>
+
+        <!-- MISSÃO, VISÃO, VALORES -->
+        <div class="card card-mvv">
+            <h3 class="mvv-title"><i class="fas fa-compass"></i> Missão, Visão e Valores</h3>
+            
+            <div class="mvv-grid">
+                <div class="mvv-item">
+                    <div class="mvv-icon">🎯</div>
+                    <h4>Nossa Missão</h4>
+                    <p>Levar informação de qualidade sobre o açaí para milhões de pessoas, promovendo saúde, educação e sustentabilidade através de conteúdo educativo, acessível e inspirador.</p>
+                </div>
+
+                <div class="mvv-item">
+                    <div class="mvv-icon">👁️</div>
+                    <h4>Nossa Visão</h4>
+                    <p>Ser a plataforma mais confiável e completa sobre açaí no Brasil, transformando a forma como as pessoas entendem e usufruem dos benefícios deste superfruto amazônico.</p>
+                </div>
+
+                <div class="mvv-item">
+                    <div class="mvv-icon">💎</div>
+                    <h4>Nossos Valores</h4>
+                    <p>Qualidade, transparência, sustentabilidade, inovação e compromisso com a saúde e bem-estar de nossos usuários. Acreditamos no poder transformador da educação e da informação.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- HISTÓRIA -->
+        <div class="card about-card">
+            <div class="about-header">
+                <div class="about-icon">📖</div>
+                <h3>Nossa História</h3>
+            </div>
+
+            <div class="about-content">
+                <p>A AçaíBio nasceu de uma paixão genuína pelo açaí e pela Amazônia. Começou como um projeto simples de compartilhar conhecimento sobre este fruto extraordinário, evoluindo para uma plataforma completa de educação e informação.</p>
+
+                <div class="history-milestones">
+                    <div class="milestone">
+                        <div class="milestone-year">2020</div>
+                        <div class="milestone-content">
+                            <h5>Nascimento do Projeto</h5>
+                            <p>Início da jornada com foco em educação sobre o açaí</p>
+                        </div>
+                    </div>
+
+                    <div class="milestone">
+                        <div class="milestone-year">2021</div>
+                        <div class="milestone-content">
+                            <h5>Primeira Expansão</h5>
+                            <p>Crescimento da comunidade e novos conteúdos</p>
+                        </div>
+                    </div>
+
+                    <div class="milestone">
+                        <div class="milestone-year">2022</div>
+                        <div class="milestone-content">
+                            <h5>Plataforma Digital</h5>
+                            <p>Lançamento da versão web completa</p>
+                        </div>
+                    </div>
+
+                    <div class="milestone">
+                        <div class="milestone-year">2023</div>
+                        <div class="milestone-content">
+                            <h5>Reconhecimento</h5>
+                            <p>Prêmio como melhor app informativo sobre superfrutos</p>
+                        </div>
+                    </div>
+
+                    <div class="milestone">
+                        <div class="milestone-year">2024</div>
+                        <div class="milestone-content">
+                            <h5>Comunidade Global</h5>
+                            <p>Alcançamos 50 mil usuários em todo o mundo</p>
+                        </div>
+                    </div>
+
+                    <div class="milestone">
+                        <div class="milestone-year">2025</div>
+                        <div class="milestone-content">
+                            <h5>Presente e Futuro</h5>
+                            <p>Continuamos inovando e expandindo nossos serviços</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- EQUIPE -->
+        <div class="card card-team">
+            <h3 class="team-title"><i class="fas fa-users"></i> Nossa Equipe</h3>
+            <p class="team-subtitle">Pessoas apaixonadas por qualidade e inovação</p>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">👨‍💼</div>
+                    <h4>Samuel Mendonça</h4>
+                    <p class="member-role">Fundador & CEO</p>
+                    <p class="member-bio">Apaixonado por tecnologia e açaí, lidera a visão estratégica da AçaíBio</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">👩‍🔬</div>
+                    <h4>Maria Silva</h4>
+                    <p class="member-role">Nutricionista Chefe</p>
+                    <p class="member-bio">Especialista em nutrição amazônica, garante conteúdo científico e preciso</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">👨‍💻</div>
+                    <h4>João Santos</h4>
+                    <p class="member-role">Desenvolvedor</p>
+                    <p class="member-bio">Especialista em desenvolvimento web, torna a plataforma acessível</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-avatar">👩‍🎨</div>
+                    <h4>Ana Costa</h4>
+                    <p class="member-role">Designer</p>
+                    <p class="member-bio">Cria uma experiência visual única e intuitiva para todos</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPROMISSOS -->
+        <div class="card card-commitments">
+            <h3><i class="fas fa-heart"></i> Nossos Compromissos</h3>
+
+            <div class="commitments-grid">
+                <div class="commitment-item">
+                    <div class="commitment-icon">🌱</div>
+                    <h4>Sustentabilidade</h4>
+                    <p>Apoiamos a preservação da floresta amazônica e práticas sustentáveis</p>
+                </div>
+
+                <div class="commitment-item">
+                    <div class="commitment-icon">📚</div>
+                    <h4>Educação</h4>
+                    <p>Oferecemos conteúdo educativo de qualidade e acessível para todos</p>
+                </div>
+
+                <div class="commitment-item">
+                    <div class="commitment-icon">🤝</div>
+                    <h4>Comunidade</h4>
+                    <p>Construímos uma comunidade engajada e solidária</p>
+                </div>
+
+                <div class="commitment-item">
+                    <div class="commitment-icon">✅</div>
+                    <h4>Transparência</h4>
+                    <p>Somos honestos sobre produtos, benefícios e limitações</p>
+                </div>
+
+                <div class="commitment-item">
+                    <div class="commitment-icon">💡</div>
+                    <h4>Inovação</h4>
+                    <p>Constantemente desenvolvemos novas formas de servir melhor</p>
+                </div>
+
+                <div class="commitment-item">
+                    <div class="commitment-icon">💪</div>
+                    <h4>Saúde</h4>
+                    <p>Promovemos bem-estar físico e mental através da nutrição</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- IMPACTO -->
+        <div class="card card-impact">
+            <h3><i class="fas fa-chart-line"></i> Nosso Impacto</h3>
+
+            <div class="impact-stats">
+                <div class="impact-stat">
+                    <div class="stat-number">50K+</div>
+                    <p>Usuários Ativos</p>
+                </div>
+
+                <div class="impact-stat">
+                    <div class="stat-number">15</div>
+                    <p>Países Alcançados</p>
+                </div>
+
+                <div class="impact-stat">
+                    <div class="stat-number">500+</div>
+                    <p>Artigos Publicados</p>
+                </div>
+
+                <div class="impact-stat">
+                    <div class="stat-number">100%</div>
+                    <p>Conteúdo Verificado</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARCERIAS -->
+        <div class="card card-partnerships">
+            <h3><i class="fas fa-handshake"></i> Nossas Parcerias</h3>
+            <p>Trabalhamos com as melhores organizações para trazer qualidade e confiabilidade</p>
+
+            <div class="partnerships-list">
+                <div class="partnership-item">
+                    <i class="fas fa-leaf"></i>
+                    <span>Associação Amazônica de Sustentabilidade</span>
+                </div>
+
+                <div class="partnership-item">
+                    <i class="fas fa-university"></i>
+                    <span>Instituto de Nutrição da Universidade Federal</span>
+                </div>
+
+                <div class="partnership-item">
+                    <i class="fas fa-users"></i>
+                    <span>Comunidades Indígenas da Amazônia</span>
+                </div>
+
+                <div class="partnership-item">
+                    <i class="fas fa-apple-alt"></i>
+                    <span>Cooperativas de Produção de Açaí</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA FINAL -->
+        <div class="card card-cta-about">
+            <h3>Quer fazer parte dessa jornada?</h3>
+            <p>Junte-se à nossa comunidade e descubra um mundo de benefícios</p>
+            <div class="cta-buttons">
+                <a href="home.html" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Voltar para Home
+                </a>
+                <a href="curiosidades.html" class="btn btn-secondary">
+                    <i class="fas fa-lightbulb"></i> Explorar Curiosidades
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaíBio - Curiosidades</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body onload="protegerPagina()">
+
+<!-- Firebase -->
+<script type="module">
+import { protegerPagina, sair } from "./script.js";
+window.protegerPagina = protegerPagina;
+window.sair = sair;
+</script>
+
+<!-- NAVBAR FIXA -->
+<nav class="navbar-fixed">
+    <div class="navbar-container">
+        <div class="navbar-brand">
+            <a href="home.html" style="color: white; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-arrow-left"></i> AçaíBio
+            </a>
+        </div>
+        <div class="navbar-menu">
+            <a href="home.html" class="nav-link">Início</a>
+            <a href="config.html" class="nav-link">Configurações</a>
+            <a href="#" onclick="sair()" class="nav-link logout">Sair</a>
+        </div>
+    </div>
+</nav>
+
+<!-- LAYOUT PRINCIPAL -->
+<div class="layout">
+
+    <!-- COLUNA DA ESQUERDA - SIDEBAR -->
+    <div class="leftSide">
+        <header class="sidebar-header">
+            <div class="header-icon">💡</div>
+            <h2>Curiosidades</h2>
+            <p class="header-subtitle">Aprenda Mais</p>
+        </header>
+
+        <nav class="sidebar-nav">
+            <a href="home.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+            </a>
+            <a href="curiosidades.html" class="nav-item active">
+                <i class="fas fa-lightbulb"></i>
+                <span>Curiosidades</span>
+            </a>
+            <a href="config.html" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+            <a href="#" onclick="sair()" class="nav-item logout-item">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-stats">
+            <div class="stat-box">
+                <div class="stat-icon">📚</div>
+                <div class="stat-info">
+                    <p class="stat-label">Conteúdo</p>
+                    <p class="stat-value">Educativo</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">🌍</div>
+                <div class="stat-info">
+                    <p class="stat-label">Origem</p>
+                    <p class="stat-value">Amazônia</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">🎓</div>
+                <div class="stat-info">
+                    <p class="stat-label">Saber</p>
+                    <p class="stat-value">Crescer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="content">
+
+        <!-- INTRODUÇÃO -->
+        <div class="card card-intro">
+            <div class="intro-icon">💡</div>
+            <h2>Curiosidades sobre o Açaí</h2>
+            <p>Descubra fatos interessantes sobre a origem, características e história do açaí - o fruto milagroso da Amazônia</p>
+        </div>
+
+        <!-- ORIGEM DO NOME -->
+        <div class="card curiosity-card">
+            <div class="curiosity-header">
+                <div class="curiosity-icon">📖</div>
+                <h3>A Origem do Nome "Açaí"</h3>
+            </div>
+            <div class="curiosity-content">
+                <div class="curiosity-text">
+                    <p>O nome "Açaí" vem de uma palavra da língua Tupi Guarani, <strong>"iwasa í"</strong>, que significa "fruto que chora" ou "fruto que libera água". Isso é uma referência ao líquido derramado durante o preparo da polpa.</p>
+                    <div class="curiosity-highlight">
+                        <i class="fas fa-quote-left"></i>
+                        <strong>Iwasa í</strong> = Fruto que chora/libera água durante o preparo
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SOBRE A ÁRVORE -->
+        <div class="card curiosity-card">
+            <div class="curiosity-header">
+                <div class="curiosity-icon">🌳</div>
+                <h3>Sobre a Árvore do Açaí</h3>
+            </div>
+            <div class="curiosity-content">
+                <p>A árvore do açaí é chamada cientificamente de <strong>Euterpe oleracea</strong>. No entanto, popularmente, ela é conhecida como <strong>palmeira-açaí</strong> ou simplesmente <strong>açaizeiro</strong>.</p>
+                
+                <div class="curiosity-info-grid">
+                    <div class="info-item">
+                        <h4><i class="fas fa-map-marker-alt"></i> Habitat Natural</h4>
+                        <p>A árvore do açaí é a chamada palmeira nativa das regiões Amazônicas, onde é cultivada para a produção do açaí</p>
+                    </div>
+                    <div class="info-item">
+                        <h4><i class="fas fa-globe"></i> Distribuição</h4>
+                        <p>Encontrada principalmente no Pará, Amazonas e nas regiões Amazônicas de outros países da América do Sul</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="curiosity-gallery">
+                <img src="assets/111aça.jpeg" alt="Árvore de açaí">
+                <img src="assets/acai1.jpg" alt="Açaí na árvore">
+            </div>
+        </div>
+
+        <!-- COMO IDENTIFICAR -->
+        <div class="card curiosity-card">
+            <div class="curiosity-header">
+                <div class="curiosity-icon">🔍</div>
+                <h3>Como Identificar um Pé de Açaí?</h3>
+            </div>
+            <div class="curiosity-content">
+                <p>O açaizeiro possui algumas características específicas de seu crescimento:</p>
+                
+                <ul class="curiosity-list">
+                    <li>
+                        <strong><i class="fas fa-circle-notch"></i> Tronco Fino</strong>
+                        <p>É liso, geralmente com cores claras</p>
+                    </li>
+                    <li>
+                        <strong><i class="fas fa-leaf"></i> Folhas Longas e Finas</strong>
+                        <p>Podem chegar a 2 metros de comprimento</p>
+                    </li>
+                    <li>
+                        <strong><i class="fas fa-apple-alt"></i> Produção de Frutos</strong>
+                        <p>Pequenos e arredondados, de coloração roxa escura</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="curiosity-gallery">
+                <img src="assets/acai5.jpg" alt="Identificação de açaí">
+                <img src="assets/acai6.jpg" alt="Fruto de açaí">
+            </div>
+        </div>
+
+        <!-- FATOS INTERESSANTES -->
+        <div class="card card-facts">
+            <h3><i class="fas fa-star"></i> Fatos Curiosos sobre o Açaí</h3>
+            
+            <div class="facts-grid">
+                <div class="fact-item">
+                    <div class="fact-number">01</div>
+                    <h4>Campeão de Antioxidantes</h4>
+                    <p>O açaí possui uma das maiores concentrações de antioxidantes entre as frutas, superando até o mirtilo</p>
+                </div>
+
+                <div class="fact-item">
+                    <div class="fact-number">02</div>
+                    <h4>Colheita Tradicional</h4>
+                    <p>Os "peconheiros" (colheitores) têm uma técnica especial de subir nas árvores usando lianas como corda</p>
+                </div>
+
+                <div class="fact-item">
+                    <div class="fact-number">03</div>
+                    <h4>Produto Amazônico</h4>
+                    <p>95% da produção mundial de açaí vem do Brasil, principalmente do Estado do Pará</p>
+                </div>
+
+                <div class="fact-item">
+                    <div class="fact-number">04</div>
+                    <h4>Alimento de Atletas</h4>
+                    <p>O açaí é conhecido como um alimento de energia pura, frequentemente consumido por atletas e praticantes de esportes</p>
+                </div>
+
+                <div class="fact-item">
+                    <div class="fact-number">05</div>
+                    <h4>Sustentabilidade</h4>
+                    <p>A produção de açaí preserva a floresta amazônica, criando incentivos econômicos para sua conservação</p>
+                </div>
+
+                <div class="fact-item">
+                    <div class="fact-number">06</div>
+                    <h4>Superfood Global</h4>
+                    <p>Considerado um "superfood" (alimento super nutritivo) em todo o mundo, especialmente na Europa e EUA</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- VALOR NUTRICIONAL -->
+        <div class="card card-nutrition">
+            <h3><i class="fas fa-heart"></i> Composição Nutricional do Açaí</h3>
+            
+            <div class="nutrition-content">
+                <p>100g de açaí contém aproximadamente:</p>
+                
+                <div class="nutrition-items">
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">🔋</div>
+                        <h4>Calorias</h4>
+                        <p><strong>80 kcal</strong></p>
+                    </div>
+
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">💪</div>
+                        <h4>Proteínas</h4>
+                        <p><strong>1,5g</strong></p>
+                    </div>
+
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">🍌</div>
+                        <h4>Carboidratos</h4>
+                        <p><strong>7g</strong></p>
+                    </div>
+
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">🧈</div>
+                        <h4>Gorduras</h4>
+                        <p><strong>5g</strong> (saudáveis)</p>
+                    </div>
+
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">✨</div>
+                        <h4>Fibras</h4>
+                        <p><strong>2,5g</strong></p>
+                    </div>
+
+                    <div class="nutrition-item">
+                        <div class="nutrition-icon">🛡️</div>
+                        <h4>Antioxidantes</h4>
+                        <p><strong>Altíssimas</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HISTÓRIA -->
+        <div class="card card-history">
+            <h3><i class="fas fa-history"></i> História do Açaí</h3>
+            
+            <div class="history-timeline">
+                <div class="history-item">
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <h4>Tempos Antigos</h4>
+                        <p>Os povos indígenas amazônicos consumiam o açaí há milhares de anos como alimento básico, fornecendo energia para suas atividades diárias</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <h4>Período Colonial</h4>
+                        <p>Com a chegada dos portugueses, o açaí continuou sendo importante para populações locais, mas era pouco conhecido fora da Amazônia</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <h4>Século XX - Desenvolvimento</h4>
+                        <p>Apenas em meados do século XX começou a produção comercial do açaí, principalmente para consumo local e regional</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <h4>Anos 2000 - Expansão Global</h4>
+                        <p>Com a descoberta de seus benefícios nutricionais por atletas e nutricionistas, o açaí conquistou o mercado mundial</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-dot"></div>
+                    <div class="history-content">
+                        <h4>Atualmente</h4>
+                        <p>O açaí é um dos produtos naturais mais exportados do Brasil, reconhecido globalmente como um superfood premium</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAMADA FINAL -->
+        <div class="card card-cta-curiosidades">
+            <h3>Apaixonado pelo Açaí?</h3>
+            <p>Agora que você conhece mais sobre este fruto extraordinário, que tal experimentar a melhor qualidade?</p>
+            <div class="cta-buttons">
+                <a href="home.html" class="btn btn-primary">
+                    <i class="fas fa-arrow-right"></i> Voltar para Home
+                </a>
+                <a href="#" onclick="document.getElementById('contact-form').scrollIntoView()" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i> Contato
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

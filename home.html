@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaíBio - Início</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="protegerPagina()">
+
+<!-- Firebase -->
+<script type="module">
+import { protegerPagina, sair } from "./script.js";
+window.protegerPagina = protegerPagina;
+window.sair = sair;
+</script>
+
+<!-- NAVBAR FIXA -->
+<nav class="navbar-fixed">
+    <div class="navbar-container">
+        <div class="navbar-brand">
+            <i class="fas fa-leaf"></i> AçaíBio
+        </div>
+        <div class="navbar-menu">
+            <a href="home.html" class="nav-link active">Início</a>
+            <a href="config.html" class="nav-link">Configurações</a>
+            <a href="#" onclick="sair()" class="nav-link logout">Sair</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">AçaíBio</h1>
+        <p class="hero-subtitle">Nutrição Pura, Natureza Perfeita</p>
+        <p class="hero-description">Descubra os benefícios incríveis do açaí 100% natural</p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('beneficios')">Saiba Mais</button>
+            <button class="btn btn-secondary" onclick="scrollToSection('processo')">Como É Feito</button>
+        </div>
+    </div>
+    <div class="hero-image" style="background-image: url('assets/111aça.jpeg');"></div>
+</section>
+
+<!-- LAYOUT PRINCIPAL -->
+<div class="layout">
+
+    <!-- COLUNA DA ESQUERDA -->
+    <div class="leftSide">
+        <header class="sidebar-header">
+            <div class="header-icon">🫐</div>
+            <h2>AçaíBio</h2>
+            <p class="header-subtitle">Premium Natural</p>
+        </header>
+
+        <nav class="sidebar-nav">
+            <a href="home.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+            </a>
+            <a href="curiosidades.html" class="nav-item">
+                <i class="fas fa-lightbulb"></i>
+                <span>Curiosidades</span>
+            </a>
+            <a href="sobre.html" class="nav-item">
+                <i class="fas fa-info-circle"></i>
+                <span>Sobre</span>
+            </a>
+            <a href="config.html" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+            <a href="#" onclick="sair()" class="nav-item logout-item">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-stats">
+            <div class="stat-box">
+                <div class="stat-icon">🌟</div>
+                <div class="stat-info">
+                    <p class="stat-label">Qualidade</p>
+                    <p class="stat-value">Premium</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <p class="stat-label">Certificado</p>
+                    <p class="stat-value">100% Bio</p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">🌱</div>
+                <div class="stat-info">
+                    <p class="stat-label">Orgânico</p>
+                    <p class="stat-value">Certificado</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-cta">
+            <h4>Oferta Especial</h4>
+            <p>Primeira compra com 20% de desconto</p>
+            <button class="btn btn-small">Aproveitar</button>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="content">
+
+        <div class="card card-welcome">
+            <div class="welcome-icon">🎉</div>
+            <h2>Bem-vindo(a) ao AçaíBio!</h2>
+            <p>Somos uma marca dedicada em trazer o melhor açaí 100% natural e orgânico para sua mesa. Temos compromisso com a qualidade, sustentabilidade e a saúde dos nossos clientes.</p>
+            <div class="welcome-stats">
+                <div class="stat">
+                    <div class="stat-number">+10</div>
+                    <p>Anos de Experiência</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">100%</div>
+                    <p>Natural</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">50K+</div>
+                    <p>Clientes Satisfeitos</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- GALERIA VISUAL -->
+        <div class="card card-gallery">
+            <h3><i class="fas fa-image"></i> Galeria de Imagens</h3>
+            <p class="card-description">Conheça nossos produtos em alta qualidade</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/acai1.jpg" alt="Açaí fresco">
+                    <div class="gallery-overlay">
+                        <p>Açaí Fresco</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/acai2.jpg" alt="Açaí processado">
+                    <div class="gallery-overlay">
+                        <p>Açaí Processado</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/acai3.jpg" alt="Açaí em tigela">
+                    <div class="gallery-overlay">
+                        <p>Tigela Premium</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BENEFÍCIOS DO AÇAÍ -->
+        <div class="card card-benefits" id="beneficios">
+            <h3><i class="fas fa-heart"></i> Benefícios do Açaí</h3>
+            <p class="card-description">Descubra por que o açaí é tão especial para sua saúde</p>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛡️</div>
+                    <h4>Poder Antioxidante</h4>
+                    <p>Protege a pele, melhora as células e reduz inflamações</p>
+                    <ul class="benefit-list">
+                        <li>✔ Protege a pele</li>
+                        <li>✔ Melhora as células</li>
+                        <li>✔ Reduz inflamações</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Fonte de Energia</h4>
+                    <p>Pré-treino perfeito e disposição garantida</p>
+                    <ul class="benefit-list">
+                        <li>✔ Pré-treino perfeito</li>
+                        <li>✔ Traz disposição</li>
+                        <li>✔ Rico em nutrientes</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">❤️</div>
+                    <h4>Saúde do Coração</h4>
+                    <p>Controla colesterol e melhora a circulação</p>
+                    <ul class="benefit-list">
+                        <li>✔ Controla colesterol</li>
+                        <li>✔ Reduz triglicerídeos</li>
+                        <li>✔ Melhora circulação</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">💪</div>
+                    <h4>Imunidade Forte</h4>
+                    <p>Fortalece o sistema imunológico naturalmente</p>
+                    <ul class="benefit-list">
+                        <li>✔ Vitaminas essenciais</li>
+                        <li>✔ Minerais importantes</li>
+                        <li>✔ Defesa do corpo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROCESSO DE PRODUÇÃO -->
+        <div class="card card-process" id="processo">
+            <h3><i class="fas fa-cogs"></i> Como o Açaí é Produzido</h3>
+            <p class="card-description">Processo cuidadoso do fruto ao produto final</p>
+
+            <div class="process-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">01</div>
+                    <h4>Colheita</h4>
+                    <p>Os peconheiros colhem os cachos manualmente nas melhores épocas do ano</p>
+                    <img src="assets/aça11.jpg" alt="Colheita de açaí">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">02</div>
+                    <h4>Limpeza e Seleção</h4>
+                    <p>Lavagem cuidadosa e separação das melhores frutas para maior qualidade</p>
+                    <img src="assets/açai2.jpg" alt="Limpeza">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">03</div>
+                    <h4>Despolpamento</h4>
+                    <p>Máquina especializada raspa a polpa sem quebrar o caroço</p>
+                    <img src="assets/açai5.jpg" alt="Despolpamento">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">04</div>
+                    <h4>Filtragem</h4>
+                    <p>Polpa passa pela peneira, separando caroços e impurezas</p>
+                    <img src="assets/açai3.jpg" alt="Filtragem">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">05</div>
+                    <h4>Padronização</h4>
+                    <p>Ajuste da textura conforme preferência: grosso, médio ou fino</p>
+                    <img src="assets/açai6.jpg" alt="Padronização">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">06</div>
+                    <h4>Envase</h4>
+                    <p>Polpa é colocada com cuidado em embalagens e congelada</p>
+                    <img src="assets/açai7.jpg" alt="Envase">
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">✨</div>
+                    <h4>Resultado Final</h4>
+                    <p>Açaí fresco, saboroso e pronto para nutrir sua vida!</p>
+                    <img src="assets/açai4.jpg" alt="Resultado">
+                </div>
+            </div>
+        </div>
+
+        <!-- DEPOIMENTOS -->
+        <div class="card card-testimonials">
+            <h3><i class="fas fa-star"></i> O Que Nossos Clientes Dizem</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Melhor qualidade de açaí que já experimentei! Recomendo para todos os amigos."</p>
+                    <p class="testimonial-author">- Maria Silva</p>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Excelente produto! Noto a diferença na minha disposição após incluir na rotina."</p>
+                    <p class="testimonial-author">- João Santos</p>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Orgulho de consumir um produto 100% natural e sustentável. Parabéns AçaíBio!"</p>
+                    <p class="testimonial-author">- Ana Costa</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAMADA PARA AÇÃO -->
+        <div class="card card-cta">
+            <h3>Pronto para Transformar sua Vida?</h3>
+            <p>Comece a desfrutar dos benefícios do açaí 100% natural hoje mesmo</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary">
+                    <i class="fas fa-shopping-cart"></i> Fazer Pedido
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-phone"></i> Fale Conosco
+                </button>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-map-marker-alt"></i> Localização</h4>
+                    <p>Pará - Brasil</p>
+                    <p>Região Amazônica</p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-phone"></i> Contato</h4>
+                    <p><a href="https://wa.me/5591993488187" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></p>
+                    <p><a href="mailto:samuelmendonca2006@gmail.com"><i class="fas fa-envelope"></i> E-mail</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-share-alt"></i> Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="https://wa.me/5591993488187" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:samuelmendonca2006@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://instagram.com/acaibio_oficial" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AçaíBio - Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart" style="color: #d63031;"></i> para sua saúde</p>
+            </div>
+        </footer>
+
+    </div>
+
+</div>
+
+<script>
+    function scrollToSection(sectionId) {
+        const element = document.getElementById(sectionId);
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+</body>
+</html>

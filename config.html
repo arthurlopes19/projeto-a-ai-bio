@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaíBio - Configurações</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body onload="protegerPagina(); carregarConfiguracao()">
+
+<script type="module">
+import { protegerPagina, sair } from "./script.js";
+window.protegerPagina = protegerPagina;
+window.sair = sair;
+</script>
+
+<!-- NAVBAR FIXA -->
+<nav class="navbar-fixed">
+    <div class="navbar-container">
+        <div class="navbar-brand">
+            <i class="fas fa-leaf"></i> AçaíBio
+        </div>
+        <div class="navbar-menu">
+            <a href="home.html" class="nav-link">Início</a>
+            <a href="config.html" class="nav-link active">Configurações</a>
+            <a href="#" onclick="sair()" class="nav-link logout">Sair</a>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<div class="config-container">
+    <!-- SIDEBAR -->
+    <div class="config-sidebar">
+        <div class="profile-card">
+            <div class="profile-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h3 id="userNameDisplay">Minha Conta</h3>
+            <p id="userEmailDisplay">email@example.com</p>
+        </div>
+
+        <nav class="config-nav">
+            <a href="#" class="config-nav-item active" onclick="showTab('perfil', event)">
+                <i class="fas fa-user"></i> Perfil
+            </a>
+            <a href="#" class="config-nav-item" onclick="showTab('seguranca', event)">
+                <i class="fas fa-shield-alt"></i> Segurança
+            </a>
+            <a href="#" class="config-nav-item" onclick="showTab('notificacoes', event)">
+                <i class="fas fa-bell"></i> Notificações
+            </a>
+            <a href="#" class="config-nav-item" onclick="showTab('ajuda', event)">
+                <i class="fas fa-question-circle"></i> Ajuda
+            </a>
+        </nav>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="config-content">
+        <!-- TAB PERFIL -->
+        <div id="perfil" class="config-tab active">
+            <div class="tab-header">
+                <h2><i class="fas fa-user"></i> Meu Perfil</h2>
+                <p>Atualize suas informações pessoais</p>
+            </div>
+
+            <form id="formPerfil" class="config-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nome">
+                            <i class="fas fa-user"></i> Nome Completo
+                        </label>
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i> Email
+                        </label>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefone">
+                            <i class="fas fa-phone"></i> Telefone
+                        </label>
+                        <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">
+                            <i class="fas fa-map-marker-alt"></i> Cidade
+                        </label>
+                        <input type="text" id="cidade" placeholder="Sua cidade">
+                    </div>
+                </div>
+
+                <div class="form-group full">
+                    <label for="bio">
+                        <i class="fas fa-feather-alt"></i> Bio
+                    </label>
+                    <textarea id="bio" placeholder="Conte um pouco sobre você..." rows="4"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Salvar Alterações
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <i class="fas fa-undo"></i> Cancelar
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- TAB SEGURANÇA -->
+        <div id="seguranca" class="config-tab">
+            <div class="tab-header">
+                <h2><i class="fas fa-shield-alt"></i> Segurança</h2>
+                <p>Gerencie a segurança da sua conta</p>
+            </div>
+
+            <div class="security-card">
+                <div class="security-item">
+                    <div class="security-info">
+                        <h4><i class="fas fa-key"></i> Alterar Senha</h4>
+                        <p>Recomenda-se alterar sua senha regularmente</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="togglePasswordForm()">
+                        Alterar
+                    </button>
+                </div>
+
+                <form id="formSenha" class="password-form" style="display: none;">
+                    <div class="form-group">
+                        <label for="senhaAtual">Senha Atual</label>
+                        <input type="password" id="senhaAtual" placeholder="Digite sua senha atual" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senhaNova">Nova Senha</label>
+                        <input type="password" id="senhaNova" placeholder="Digite a nova senha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senhaConfirm">Confirmar Senha</label>
+                        <input type="password" id="senhaConfirm" placeholder="Confirme a nova senha" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-check"></i> Salvar Nova Senha
+                        </button>
+                        <button type="button" class="btn btn-secondary" onclick="togglePasswordForm()">
+                            <i class="fas fa-times"></i> Cancelar
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="security-card">
+                <div class="security-item">
+                    <div class="security-info">
+                        <h4><i class="fas fa-check-circle"></i> Verificação em Duas Etapas</h4>
+                        <p>Adicione uma camada extra de segurança</p>
+                    </div>
+                    <button class="btn btn-secondary">Ativar</button>
+                </div>
+            </div>
+
+            <div class="security-card">
+                <div class="security-item">
+                    <div class="security-info">
+                        <h4><i class="fas fa-sign-out-alt"></i> Sessões Ativas</h4>
+                        <p>Gerencie seus acessos em outros dispositivos</p>
+                    </div>
+                    <button class="btn btn-secondary">Visualizar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB NOTIFICAÇÕES -->
+        <div id="notificacoes" class="config-tab">
+            <div class="tab-header">
+                <h2><i class="fas fa-bell"></i> Notificações</h2>
+                <p>Controle como deseja receber atualizações</p>
+            </div>
+
+            <div class="notification-card">
+                <div class="notification-item">
+                    <div class="notification-info">
+                        <h4>Notificações por Email</h4>
+                        <p>Receba atualizações sobre sua conta</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="notification-item">
+                    <div class="notification-info">
+                        <h4>Ofertas e Promoções</h4>
+                        <p>Fique sabendo de nossas ofertas exclusivas</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="notification-item">
+                    <div class="notification-info">
+                        <h4>Novidades e Conteúdo</h4>
+                        <p>Receba nossas dicas e receitas</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+
+                <div class="notification-item">
+                    <div class="notification-info">
+                        <h4>Atualizações de Pedidos</h4>
+                        <p>Acompanhe o status de seus pedidos</p>
+                    </div>
+                    <label class="toggle-switch">
+                        <input type="checkbox" checked>
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB AJUDA -->
+        <div id="ajuda" class="config-tab">
+            <div class="tab-header">
+                <h2><i class="fas fa-question-circle"></i> Ajuda</h2>
+                <p>Encontre respostas para suas dúvidas</p>
+            </div>
+
+            <div class="faq-section">
+                <div class="faq-item">
+                    <h4><i class="fas fa-question"></i> Como faço para recuperar minha senha?</h4>
+                    <p>Clique em "Segurança" acima e selecione "Alterar Senha". Siga as instruções para criar uma nova senha segura.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4><i class="fas fa-question"></i> Como atualizo minhas informações?</h4>
+                    <p>Acesse a aba "Perfil" e edite seus dados. Não esqueça de clicar em "Salvar Alterações".</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4><i class="fas fa-question"></i> Como cancelo minha conta?</h4>
+                    <p>Entre em contato conosco através do WhatsApp ou email para solicitar o cancelamento de sua conta.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4><i class="fas fa-question"></i> Como dou feedback?</h4>
+                    <p>Adoraríamos saber sua opinião! Entre em contato conosco pelas redes sociais ou email.</p>
+                </div>
+            </div>
+
+            <div class="help-contact">
+                <h3><i class="fas fa-headset"></i> Precisa de ajuda?</h3>
+                <p>Entre em contato com nosso time de suporte</p>
+                <div class="contact-buttons">
+                    <a href="https://wa.me/5591993488187" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="mailto:samuelmendonca2006@gmail.com" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showTab(tabName, event) {
+        event.preventDefault();
+        
+        // Hide all tabs
+        document.querySelectorAll('.config-tab').forEach(tab => {
+            tab.classList.remove('active');
+        });
+        
+        // Remove active class from nav items
+        document.querySelectorAll('.config-nav-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        
+        // Show selected tab
+        document.getElementById(tabName).classList.add('active');
+        event.target.closest('.config-nav-item').classList.add('active');
+    }
+
+    function togglePasswordForm() {
+        const form = document.getElementById('formSenha');
+        form.style.display = form.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function carregarConfiguracao() {
+        const userEmail = localStorage.getItem("userEmail");
+        const userNome = localStorage.getItem("userNome") || "Usuário AçaíBio";
+        
+        document.getElementById('userNameDisplay').textContent = userNome;
+        document.getElementById('userEmailDisplay').textContent = userEmail;
+        document.getElementById('email').value = userEmail;
+        document.getElementById('nome').value = userNome;
+    }
+
+    document.getElementById('formPerfil').addEventListener('submit', function(e) {
+        e.preventDefault();
+        localStorage.setItem('userNome', document.getElementById('nome').value);
+        alert('Perfil atualizado com sucesso!');
+        carregarConfiguracao();
+    });
+
+    document.getElementById('formSenha').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const senhaNova = document.getElementById('senhaNova').value;
+        const senhaConfirm = document.getElementById('senhaConfirm').value;
+        
+        if (senhaNova !== senhaConfirm) {
+            alert('As senhas não coincidem!');
+            return;
+        }
+        
+        localStorage.setItem('userSenha', senhaNova);
+        alert('Senha alterada com sucesso!');
+        togglePasswordForm();
+    });
+</script>
+
+</body>
+</html>
+
+

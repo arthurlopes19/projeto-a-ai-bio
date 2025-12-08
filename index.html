@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AçaíBio - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="auth-body">
+
+<!-- BACKGROUND DECORATIVO -->
+<div class="auth-background">
+    <div class="shape shape-1">🫐</div>
+    <div class="shape shape-2">🫐</div>
+    <div class="shape shape-3">🫐</div>
+</div>
+
+<!-- CONTAINER LOGIN -->
+<div class="auth-container">
+    <div class="auth-card">
+        <!-- HEADER -->
+        <div class="auth-header">
+            <div class="auth-logo">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <h1>AçaíBio</h1>
+            <p>Bem-vindo de volta</p>
+        </div>
+
+        <!-- FORM LOGIN -->
+        <form class="auth-form" onsubmit="return handleLogin(event)">
+            <div class="form-group">
+                <label for="logEmail">
+                    <i class="fas fa-envelope"></i> Email
+                </label>
+                <input 
+                    type="email" 
+                    id="logEmail" 
+                    placeholder="seu@email.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="logSenha">
+                    <i class="fas fa-lock"></i> Senha
+                </label>
+                <input 
+                    type="password" 
+                    id="logSenha" 
+                    placeholder="••••••••"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="btn btn-login">
+                <i class="fas fa-sign-in-alt"></i> Entrar
+            </button>
+        </form>
+
+        <!-- DIVIDER -->
+        <div class="auth-divider">
+            <span>Novo por aqui?</span>
+        </div>
+
+        <!-- SIGNUP LINK -->
+        <a href="cadastro.html" class="btn btn-signup">
+            <i class="fas fa-user-plus"></i> Criar Conta
+        </a>
+
+        <!-- FOOTER -->
+        <div class="auth-footer">
+            <p>🌱 Nutrição Pura, Natureza Perfeita</p>
+        </div>
+    </div>
+
+    <!-- SIDE INFO -->
+    <div class="auth-info">
+        <div class="info-card">
+            <i class="fas fa-heart"></i>
+            <h3>100% Natural</h3>
+            <p>Açaí puro e orgânico direto da Amazônia</p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-check"></i>
+            <h3>Certificado</h3>
+            <p>Qualidade garantida e testada</p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Puro Poder</h3>
+            <p>Cheio de antioxidantes e nutrientes</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
