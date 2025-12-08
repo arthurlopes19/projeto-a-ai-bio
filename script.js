@@ -165,3 +165,6 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+// Export functions for use when this file is imported as an ES module
+export { handleCadastro, handleLogin, protegerPagina, sair };

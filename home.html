@@ -42,7 +42,9 @@ window.sair = sair;
             <button class="btn btn-secondary" onclick="scrollToSection('processo')">Como É Feito</button>
         </div>
     </div>
-    <div class="hero-image" style="background-image: url('assets/111aça.jpeg');"></div>
+    <div class="hero-image">
+        <img src="assets/111aça.jpeg" alt="Açaí" class="hero-img">
+    </div>
 </section>
 
 <!-- LAYOUT PRINCIPAL -->
@@ -81,21 +83,18 @@ window.sair = sair;
 
         <div class="sidebar-stats">
             <div class="stat-box">
-                <div class="stat-icon">🌟</div>
                 <div class="stat-info">
                     <p class="stat-label">Qualidade</p>
                     <p class="stat-value">Premium</p>
                 </div>
             </div>
             <div class="stat-box">
-                <div class="stat-icon">✅</div>
                 <div class="stat-info">
                     <p class="stat-label">Certificado</p>
                     <p class="stat-value">100% Bio</p>
                 </div>
             </div>
             <div class="stat-box">
-                <div class="stat-icon">🌱</div>
                 <div class="stat-info">
                     <p class="stat-label">Orgânico</p>
                     <p class="stat-value">Certificado</p>
@@ -119,42 +118,10 @@ window.sair = sair;
             <p>Somos uma marca dedicada em trazer o melhor açaí 100% natural e orgânico para sua mesa. Temos compromisso com a qualidade, sustentabilidade e a saúde dos nossos clientes.</p>
             <div class="welcome-stats">
                 <div class="stat">
-                    <div class="stat-number">+10</div>
-                    <p>Anos de Experiência</p>
                 </div>
                 <div class="stat">
-                    <div class="stat-number">100%</div>
-                    <p>Natural</p>
                 </div>
                 <div class="stat">
-                    <div class="stat-number">50K+</div>
-                    <p>Clientes Satisfeitos</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- GALERIA VISUAL -->
-        <div class="card card-gallery">
-            <h3><i class="fas fa-image"></i> Galeria de Imagens</h3>
-            <p class="card-description">Conheça nossos produtos em alta qualidade</p>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="assets/acai1.jpg" alt="Açaí fresco">
-                    <div class="gallery-overlay">
-                        <p>Açaí Fresco</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/acai2.jpg" alt="Açaí processado">
-                    <div class="gallery-overlay">
-                        <p>Açaí Processado</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/acai3.jpg" alt="Açaí em tigela">
-                    <div class="gallery-overlay">
-                        <p>Tigela Premium</p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -165,7 +132,6 @@ window.sair = sair;
             <p class="card-description">Descubra por que o açaí é tão especial para sua saúde</p>
             <div class="benefits-grid">
                 <div class="benefit-item">
-                    <div class="benefit-icon">🛡️</div>
                     <h4>Poder Antioxidante</h4>
                     <p>Protege a pele, melhora as células e reduz inflamações</p>
                     <ul class="benefit-list">
@@ -176,7 +142,6 @@ window.sair = sair;
                 </div>
 
                 <div class="benefit-item">
-                    <div class="benefit-icon">⚡</div>
                     <h4>Fonte de Energia</h4>
                     <p>Pré-treino perfeito e disposição garantida</p>
                     <ul class="benefit-list">
@@ -187,7 +152,6 @@ window.sair = sair;
                 </div>
 
                 <div class="benefit-item">
-                    <div class="benefit-icon">❤️</div>
                     <h4>Saúde do Coração</h4>
                     <p>Controla colesterol e melhora a circulação</p>
                     <ul class="benefit-list">
@@ -198,7 +162,6 @@ window.sair = sair;
                 </div>
 
                 <div class="benefit-item">
-                    <div class="benefit-icon">💪</div>
                     <h4>Imunidade Forte</h4>
                     <p>Fortalece o sistema imunológico naturalmente</p>
                     <ul class="benefit-list">
@@ -267,41 +230,7 @@ window.sair = sair;
             </div>
         </div>
 
-        <!-- DEPOIMENTOS -->
-        <div class="card card-testimonials">
-            <h3><i class="fas fa-star"></i> O Que Nossos Clientes Dizem</h3>
-            <div class="testimonials-grid">
-                <div class="testimonial">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"Melhor qualidade de açaí que já experimentei! Recomendo para todos os amigos."</p>
-                    <p class="testimonial-author">- Maria Silva</p>
-                </div>
-                <div class="testimonial">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"Excelente produto! Noto a diferença na minha disposição após incluir na rotina."</p>
-                    <p class="testimonial-author">- João Santos</p>
-                </div>
-                <div class="testimonial">
-                    <div class="stars">⭐⭐⭐⭐⭐</div>
-                    <p>"Orgulho de consumir um produto 100% natural e sustentável. Parabéns AçaíBio!"</p>
-                    <p class="testimonial-author">- Ana Costa</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- CHAMADA PARA AÇÃO -->
-        <div class="card card-cta">
-            <h3>Pronto para Transformar sua Vida?</h3>
-            <p>Comece a desfrutar dos benefícios do açaí 100% natural hoje mesmo</p>
-            <div class="cta-buttons">
-                <button class="btn btn-primary">
-                    <i class="fas fa-shopping-cart"></i> Fazer Pedido
-                </button>
-                <button class="btn btn-secondary">
-                    <i class="fas fa-phone"></i> Fale Conosco
-                </button>
-            </div>
-        </div>
+       
 
         <!-- FOOTER -->
         <footer class="footer">

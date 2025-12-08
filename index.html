@@ -95,6 +95,9 @@
     </div>
 </div>
 
-<script src="script.js"></script>
+<script type="module">
+import { handleLogin } from './script.js';
+window.handleLogin = handleLogin;
+</script>
 </body>
 </html>
