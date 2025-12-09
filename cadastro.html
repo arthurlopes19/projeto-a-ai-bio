@@ -17,7 +17,7 @@
 </div>
 
 <!-- CONTAINER CADASTRO -->
-<div class="auth-container">
+<div class="auth-container auth-single">
     <div class="auth-card">
         <!-- HEADER -->
         <div class="auth-header">
@@ -106,27 +106,11 @@
             <p>🌱 Comece sua jornada de saúde hoje</p>
         </div>
     </div>
-
-    <!-- SIDE INFO -->
-    <div class="auth-info">
-        <div class="info-card">
-            <i class="fas fa-gift"></i>
-            <h3>Oferta Inicial</h3>
-            <p>20% de desconto na primeira compra</p>
-        </div>
-        <div class="info-card">
-            <i class="fas fa-shipping-fast"></i>
-            <h3>Frete Grátis</h3>
-            <p>Em compras acima de R$ 100</p>
-        </div>
-        <div class="info-card">
-            <i class="fas fa-star"></i>
-            <h3>Comunidade</h3>
-            <p>Acesso a receitas e dicas exclusivas</p>
-        </div>
-    </div>
 </div>
 
-<script src="script.js"></script>
+<script type="module">
+import { handleCadastro } from './script.js';
+window.handleCadastro = handleCadastro;
+</script>
 </body>
 </html>

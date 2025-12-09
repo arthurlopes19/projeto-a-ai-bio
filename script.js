@@ -23,20 +23,24 @@ function handleCadastro(event) {
         return false;
     }
 
-    // Verificar se email já existe
-    if (localStorage.getItem("userEmail")) {
+    // Persistir usuário em um array 'users' no localStorage
+    const users = JSON.parse(localStorage.getItem("users") || "[]");
+
+    // Verificar se email já existe (case-insensitive)
+    const exists = users.some(u => u.email.toLowerCase() === email.toLowerCase());
+    if (exists) {
         showAlert("Este email já está cadastrado!", "error");
         return false;
     }
 
-    // Salvar dados
-    localStorage.setItem("userEmail", email);
-    localStorage.setItem("userSenha", senha);
-    localStorage.setItem("userNome", nome);
+    // Salvar novo usuário
+    users.push({ email: email, senha: senha, nome: nome });
+    localStorage.setItem("users", JSON.stringify(users));
+    // Mantemos a chave 'logado' como false até o usuário se autenticar
     localStorage.setItem("logado", "false");
 
     showAlert("✅ Cadastro realizado com sucesso! Redirecionando para login...", "success");
-    
+
     setTimeout(() => {
         window.location.href = "index.html";
     }, 1500);
@@ -56,13 +60,16 @@ function handleLogin(event) {
         return false;
     }
 
-    const emailSalvo = localStorage.getItem("userEmail");
-    const senhaSalva = localStorage.getItem("userSenha");
+    // Buscar usuário no array 'users'
+    const users = JSON.parse(localStorage.getItem("users") || "[]");
+    const user = users.find(u => u.email.toLowerCase() === email.toLowerCase());
 
-    if (email === emailSalvo && senha === senhaSalva) {
+    if (user && user.senha === senha) {
         localStorage.setItem("logado", "true");
+        localStorage.setItem("userEmail", user.email);
+        localStorage.setItem("userNome", user.nome || "");
         showAlert("✅ Login realizado com sucesso!", "success");
-        
+
         setTimeout(() => {
             window.location.href = "home.html";
         }, 1000);
@@ -87,6 +94,9 @@ function protegerPagina() {
 function sair() {
     if (confirm("Tem certeza que deseja sair?")) {
         localStorage.setItem("logado", "false");
+        // Limpar informações da sessão atual (mas manter lista 'users')
+        localStorage.removeItem("userEmail");
+        localStorage.removeItem("userNome");
         showAlert("👋 Até logo! Você foi desconectado.", "info");
         
         setTimeout(() => {
